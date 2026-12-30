@@ -1,7 +1,7 @@
 {
-  "version": "0.9.1",
-  "notes": "Arreglo de botones y Crear cuenta, Explorar fijo tipo app, BAENEX más ligero en móvil y opción para descargar BAEZ IA después de crear la cuenta.",
+  "version": "0.9.2",
+  "notes": "Explorar fijo tipo app con tarjetas tocables sin botones ni favoritos, arreglo de botones y Crear cuenta, BAENEX más ligero en móvil y opción para descargar BAEZ IA después de crear la cuenta.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.1_actualizacion_menu.zip",
-  "sha256": "a3035981ae624fe53f9daf452184b71b659486d9f2d5efdcdcf3d2ae11fb0b9b"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.2_actualizacion_menu.zip",
+  "sha256": "43da4eb847a814c0c0d07a7c39568e4f079584a3f6705f8c664b9e342f5ac7b6"
 }
