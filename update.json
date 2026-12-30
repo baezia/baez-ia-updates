@@ -1,7 +1,7 @@
 {
-  "version": "0.9.3",
-  "notes": "Arreglo para entrar al chat tocando la tarjeta del personaje en Explorar, con Explorar fijo tipo app sin botones ni favoritos.",
+  "version": "0.9.4",
+  "notes": "Arreglo de Chat no encontrado al hablar con un personaje y aviso claro para descargar BAENEX Ligero.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.3_actualizacion_menu.zip",
-  "sha256": "405fb1768527ade6b80f50eb3c48d1789661dbb882b0ded05de414e3317108f2"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.4_actualizacion_menu.zip",
+  "sha256": "ba2ef73c7da11272109427fdf766d64c2ead1b60df7ba1b68d9a4830370fa3d9"
 }
