@@ -1,7 +1,7 @@
 {
-  "version": "0.9.10",
-  "notes": "Las cuentas ya no se cierran al actualizar y panel con inicios de sesion y cuentas creadas.",
+  "version": "0.9.11",
+  "notes": "Arreglo del motor al enviar mensajes: se recrea solo si se interrumpe y reintenta sin perder tu mensaje.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.10_actualizacion_menu.zip",
-  "sha256": "ed40b73354c35ca5b5f2d21236011ef63d5ca61d99377a5d22b342241e889eda"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.11_actualizacion_menu.zip",
+  "sha256": "cf77f403a2829d75d7ae10253165d9ae0446e876f0cf54b5e67a0a659af7bbfe"
 }
