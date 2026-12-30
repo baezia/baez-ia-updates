@@ -1,7 +1,7 @@
 {
-  "version": "0.9.6",
-  "notes": "Arreglo de crear cuenta: formulario visible en el telefono, reglas claras y registros guardados de forma segura.",
+  "version": "0.9.7",
+  "notes": "Todos los modelos adaptados para telefono: Ultra, Ligero, Normal y Calidad de telefono, sin modelo de PC.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.6_actualizacion_menu.zip",
-  "sha256": "0a23ef8322bee6f86aeee905c7f3c58f55ffa80ae109b6b75c3ac6e878f50f33"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.7_actualizacion_menu.zip",
+  "sha256": "0d517be0daeca5cb714e2333de2e7e3a6e0b8617472f2012e18a03a1ff188faf"
 }
