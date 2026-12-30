@@ -1,7 +1,7 @@
 {
-  "version": "0.9.8",
-  "notes": "Versiones para telefono de todos los modelos: compilaciones q4 de baja memoria con contexto de telefono.",
+  "version": "0.9.9",
+  "notes": "Ultra con memoria mejorada y ayuda interna del chat en todos los modelos, sin descargar nada extra.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.8_actualizacion_menu.zip",
-  "sha256": "a458e555968f2e44557fe28e1bbead3fefb8e719bead16a4bf0a68232a46eb14"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.9_actualizacion_menu.zip",
+  "sha256": "8fdf6e90eebc1965141ef483a2b3e55f6cdce11594b15951a2061e996098a20b"
 }
