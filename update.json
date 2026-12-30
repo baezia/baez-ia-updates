@@ -1,7 +1,7 @@
 {
-  "version": "0.9.4",
-  "notes": "Arreglo de Chat no encontrado al hablar con un personaje y aviso claro para descargar BAENEX Ligero.",
+  "version": "0.9.5",
+  "notes": "Chat tipo app con foto de fondo e introduccion que se recoge, optimizacion anti-crash para el motor Ligero y arreglo de Chat no encontrado.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.4_actualizacion_menu.zip",
-  "sha256": "ba2ef73c7da11272109427fdf766d64c2ead1b60df7ba1b68d9a4830370fa3d9"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.5_actualizacion_menu.zip",
+  "sha256": "746eb9f0c42f14657864698e290b1603ac57a87ae63dc6d214759c9c0bcafda9"
 }
