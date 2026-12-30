@@ -1,7 +1,7 @@
 {
-  "version": "0.9.9",
-  "notes": "Ultra con memoria mejorada y ayuda interna del chat en todos los modelos, sin descargar nada extra.",
+  "version": "0.9.10",
+  "notes": "Las cuentas ya no se cierran al actualizar y panel con inicios de sesion y cuentas creadas.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.9_actualizacion_menu.zip",
-  "sha256": "8fdf6e90eebc1965141ef483a2b3e55f6cdce11594b15951a2061e996098a20b"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.10_actualizacion_menu.zip",
+  "sha256": "ed40b73354c35ca5b5f2d21236011ef63d5ca61d99377a5d22b342241e889eda"
 }
