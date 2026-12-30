@@ -1,7 +1,7 @@
 {
-  "version": "0.9.7",
-  "notes": "Todos los modelos adaptados para telefono: Ultra, Ligero, Normal y Calidad de telefono, sin modelo de PC.",
+  "version": "0.9.8",
+  "notes": "Versiones para telefono de todos los modelos: compilaciones q4 de baja memoria con contexto de telefono.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.7_actualizacion_menu.zip",
-  "sha256": "0d517be0daeca5cb714e2333de2e7e3a6e0b8617472f2012e18a03a1ff188faf"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.8_actualizacion_menu.zip",
+  "sha256": "a458e555968f2e44557fe28e1bbead3fefb8e719bead16a4bf0a68232a46eb14"
 }
