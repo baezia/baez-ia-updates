@@ -1,7 +1,7 @@
 {
-  "version": "0.9.5",
-  "notes": "Chat tipo app con foto de fondo e introduccion que se recoge, optimizacion anti-crash para el motor Ligero y arreglo de Chat no encontrado.",
+  "version": "0.9.6",
+  "notes": "Arreglo de crear cuenta: formulario visible en el telefono, reglas claras y registros guardados de forma segura.",
   "released": "2026-12-30",
-  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.5_actualizacion_menu.zip",
-  "sha256": "746eb9f0c42f14657864698e290b1603ac57a87ae63dc6d214759c9c0bcafda9"
+  "url": "https://raw.githubusercontent.com/baezia/baez-ia-updates/main/BAEZ_IA_0.9.6_actualizacion_menu.zip",
+  "sha256": "0a23ef8322bee6f86aeee905c7f3c58f55ffa80ae109b6b75c3ac6e878f50f33"
 }
